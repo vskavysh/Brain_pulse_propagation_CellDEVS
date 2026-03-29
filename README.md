@@ -101,10 +101,15 @@ Experiments (scenarios) are located in `scenarios/` folder
 From the root folder (the one containing `build_sim.sh`), execute the following commands:
 
 `bin/brain_wave_celldevs scenarios/1_scenario_11x11_center_alwaysfiring_config.json`
+
 `bin/brain_wave_celldevs scenarios/2_scenario_11x11_center_neverfiring_config.json`
+
 `bin/brain_wave_celldevs scenarios/3_scenario_21x21_offcenter_defaultfiring_config.json`
+
 `bin/brain_wave_celldevs scenarios/4_scenario_21x21_twoneurons_alwaysfiring_config.json`
+
 `bin/brain_wave_celldevs scenarios/5_scenario_21x21_twoneurons_differentfiringrates_config.json`
+
 `bin/brain_wave_celldevs scenarios/6_scenario_51x51_threeneurons_defaultfiring_config.json`
 
 The log files will be located in `scenarios/`.
